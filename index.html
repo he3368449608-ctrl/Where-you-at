@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Come From Away Campaign</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #0f172a;
+    color: white;
+}
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+}
+h1 {
+    font-size: 42px;
+}
+.section {
+    margin-top: 40px;
+    padding: 20px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 12px;
+}
+button {
+    background: #22c55e;
+    color: black;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: none;
+}
+.hidden {
+    display: none;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Where were you when the world stopped?</h1>
+    <p>Share your memory and connect with a story about kindness, connection, and community.</p>
+
+    <div class="section">
+        <h2>Share Your Story</h2>
+        <input type="text" id="name" placeholder="Your name (optional)">
+        <textarea id="memory" rows="4" placeholder="Share your memory..."></textarea>
+        <button onclick="submitStory()">Share My Story</button>
+    </div>
+
+    <div class="section hidden" id="result">
+        <h2>Thank you for sharing.</h2>
+        <p>Now experience a story about strangers becoming family.</p>
+        <h3>Bring a Stranger Night — 50% off your second ticket</h3>
+        <button onclick="window.open('https://theatreharrisburg.com')">Buy Tickets Now</button>
+    </div>
+
+</div>
+
+<script>
+function submitStory() {
+    document.getElementById('result').classList.remove('hidden');
+}
+</script>
+
+</body>
+</html>
